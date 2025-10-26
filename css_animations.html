@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations & Transitions</title>
+    <link rel="stylesheet" href="css_animations.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header dengan animasi -->
+        <header class="header">
+            <div class="logo">
+                <h1 class="logo-text">CSS Animations</h1>
+                <span class="logo-subtitle">Belajar Animasi & Transisi</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="#transitions">Transitions</a></li>
+                    <li><a href="#animations">Animations</a></li>
+                    <li><a href="#keyframes">Keyframes</a></li>
+                    <li><a href="#practical">Praktis</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero Section dengan animasi -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Mari Belajar CSS Animations</h2>
+                <p class="hero-subtitle">Buat website yang hidup dengan animasi yang smooth</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary pulse">Mulai Belajar</button>
+                    <button class="btn btn-secondary bounce">Lihat Demo</button>
+                </div>
+            </div>
+            <div class="hero-animation">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transitions Section -->
+        <section class="section" id="transitions">
+            <div class="section-header">
+                <h2>CSS Transitions</h2>
+                <p>Perubahan smooth dari satu state ke state lainnya</p>
+            </div>
+            
+            <div class="transitions-demo">
+                <div class="demo-group">
+                    <h3>Hover Effects</h3>
+                    <div class="demo-items">
+                        <div class="demo-item hover-scale">
+                            <div class="demo-content">Scale</div>
+                        </div>
+                        <div class="demo-item hover-rotate">
+                            <div class="demo-content">Rotate</div>
+                        </div>
+                        <div class="demo-item hover-color">
+                            <div class="demo-content">Color</div>
+                        </div>
+                        <div class="demo-item hover-shadow">
+                            <div class="demo-content">Shadow</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-group">
+                    <h3>Button Animations</h3>
+                    <div class="button-demos">
+                        <button class="btn-demo btn-slide">Slide Effect</button>
+                        <button class="btn-demo btn-fill">Fill Effect</button>
+                        <button class="btn-demo btn-bounce">Bounce Effect</button>
+                        <button class="btn-demo btn-shake">Shake Effect</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animations Section -->
+        <section class="section" id="animations">
+            <div class="section-header">
+                <h2>CSS Animations</h2>
+                <p>Animasi yang berulang dan kompleks dengan keyframes</p>
+            </div>
+            
+            <div class="animations-demo">
+                <div class="demo-group">
+                    <h3>Loading Animations</h3>
+                    <div class="loading-demos">
+                        <div class="spinner"></div>
+                        <div class="dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="pulse-circle"></div>
+                        <div class="wave">
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-group">
+                    <h3>Floating Elements</h3>
+                    <div class="floating-demo">
+                        <div class="float-item float-1">🌟</div>
+                        <div class="float-item float-2">🚀</div>
+                        <div class="float-item float-3">💫</div>
+                        <div class="float-item float-4">⭐</div>
+                        <div class="float-item float-5">✨</div>
+                    </div>
+                </div>
+                
+                <div class="demo-group">
+                    <h3>Text Animations</h3>
+                    <div class="text-animations">
+                        <div class="text-slide">Text Slide Animation</div>
+                        <div class="text-fade">Text Fade Animation</div>
+                        <div class="text-bounce">Text Bounce Animation</div>
+                        <div class="text-typing">Typing Animation Effect</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keyframes Section -->
+        <section class="section" id="keyframes">
+            <div class="section-header">
+                <h2>Keyframes & Complex Animations</h2>
+                <p>Animasi kompleks dengan kontrol penuh</p>
+            </div>
+            
+            <div class="keyframes-demo">
+                <div class="demo-group">
+                    <h3>Morphing Shapes</h3>
+                    <div class="morphing-demo">
+                        <div class="morph-shape"></div>
+                    </div>
+                </div>
+                
+                <div class="demo-group">
+                    <h3>3D Transformations</h3>
+                    <div class="transform-3d">
+                        <div class="cube">
+                            <div class="face front">Front</div>
+                            <div class="face back">Back</div>
+                            <div class="face right">Right</div>
+                            <div class="face left">Left</div>
+                            <div class="face top">Top</div>
+                            <div class="face bottom">Bottom</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-group">
+                    <h3>Progress Animations</h3>
+                    <div class="progress-demos">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75%"></div>
+                        </div>
+                        <div class="circular-progress">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#667eea" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                            </svg>
+                            <div class="progress-text">85%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practical Section -->
+        <section class="section" id="practical">
+            <div class="section-header">
+                <h2>Implementasi Praktis</h2>
+                <p>Contoh penggunaan animasi dalam website nyata</p>
+            </div>
+            
+            <div class="practical-demo">
+                <div class="card-container">
+                    <div class="practical-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">📱</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Mobile App Design</h3>
+                            <p>Desain aplikasi mobile dengan animasi yang smooth</p>
+                            <button class="card-btn">Learn More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="practical-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">💻</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Web Development</h3>
+                            <p>Website modern dengan interaksi yang menarik</p>
+                            <button class="card-btn">Learn More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="practical-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">🎨</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>UI/UX Design</h3>
+                            <p>Interface yang user-friendly dengan animasi</p>
+                            <button class="card-btn">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="interactive-demo">
+                    <h3>Interactive Demo</h3>
+                    <div class="demo-controls">
+                        <button class="control-btn" data-animation="bounce">Bounce</button>
+                        <button class="control-btn" data-animation="shake">Shake</button>
+                        <button class="control-btn" data-animation="pulse">Pulse</button>
+                        <button class="control-btn" data-animation="rotate">Rotate</button>
+                    </div>
+                    <div class="demo-target">
+                        <div class="target-element">Click buttons to animate me!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <h3>CSS Animations</h3>
+                    <p>Membuat website yang hidup dengan animasi</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Home</a>
+                    <a href="#" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Interactive Demo Script
+        document.querySelectorAll('.control-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const animation = this.getAttribute('data-animation');
+                const target = document.querySelector('.target-element');
+                
+                // Remove previous animation classes
+                target.className = 'target-element';
+                
+                // Add new animation
+                setTimeout(() => {
+                    target.classList.add(animation);
+                }, 10);
+            });
+        });
+
+        // Progress bar animation
+        const progressFill = document.querySelector('.progress-fill');
+        if (progressFill) {
+            setTimeout(() => {
+                progressFill.style.width = progressFill.getAttribute('data-width');
+            }, 1000);
+        }
+
+        // Circular progress animation
+        const circle = document.querySelector('.progress-ring-circle');
+        if (circle) {
+            const radius = circle.r.baseVal.value;
+            const circumference = radius * 2 * Math.PI;
+            
+            circle.style.strokeDasharray = `${circumference} ${circumference}`;
+            circle.style.strokeDashoffset = circumference;
+            
+            setTimeout(() => {
+                const offset = circumference - (85 / 100) * circumference;
+                circle.style.strokeDashoffset = offset;
+            }, 1000);
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

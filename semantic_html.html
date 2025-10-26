@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML - Struktur Website Modern</title>
+    <link rel="stylesheet" href="semantic_html.css">
+</head>
+<body>
+    <!-- Header dengan navigasi -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>SMK RPL</h1>
+                <span>Semantic HTML</span>
+            </div>
+            <nav class="navigation" role="navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="#home" aria-current="page">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main content area -->
+    <main class="main-content">
+        <!-- Hero section -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 id="hero-title">Belajar Semantic HTML</h2>
+                    <p class="hero-subtitle">Struktur HTML yang bermakna untuk website modern</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary">Mulai Belajar</button>
+                        <button class="btn btn-secondary">Lihat Contoh</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="code-preview">
+                        <pre><code>&lt;header&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="about-title">Tentang Semantic HTML</h2>
+                    <p>HTML5 memperkenalkan elemen semantik yang memberikan makna pada struktur konten</p>
+                </header>
+                
+                <div class="about-content">
+                    <article class="about-article">
+                        <h3>Mengapa Semantic HTML Penting?</h3>
+                        <p>Semantic HTML membantu mesin pencari, screen reader, dan developer memahami struktur konten website dengan lebih baik.</p>
+                        <ul>
+                            <li><strong>Accessibility:</strong> Membantu pengguna dengan disabilitas</li>
+                            <li><strong>SEO:</strong> Meningkatkan peringkat di mesin pencari</li>
+                            <li><strong>Maintainability:</strong> Kode lebih mudah dipahami dan dirawat</li>
+                            <li><strong>Future-proof:</strong> Siap untuk teknologi masa depan</li>
+                        </ul>
+                    </article>
+                    
+                    <aside class="about-sidebar">
+                        <div class="info-card">
+                            <h4>Elemen Semantic HTML5</h4>
+                            <ul class="semantic-list">
+                                <li><code>&lt;header&gt;</code> - Header halaman</li>
+                                <li><code>&lt;nav&gt;</code> - Navigasi</li>
+                                <li><code>&lt;main&gt;</code> - Konten utama</li>
+                                <li><code>&lt;section&gt;</code> - Bagian konten</li>
+                                <li><code>&lt;article&gt;</code> - Artikel independen</li>
+                                <li><code>&lt;aside&gt;</code> - Konten samping</li>
+                                <li><code>&lt;footer&gt;</code> - Footer halaman</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services section -->
+        <section class="services" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="services-title">Layanan Pembelajaran</h2>
+                    <p>Materi pembelajaran HTML semantik untuk siswa SMK RPL</p>
+                </header>
+                
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">📝</div>
+                        <h3>HTML Dasar</h3>
+                        <p>Pelajari struktur HTML5 dan elemen semantik dasar</p>
+                        <ul>
+                            <li>Document structure</li>
+                            <li>Semantic elements</li>
+                            <li>Accessibility basics</li>
+                        </ul>
+                        <button class="btn btn-outline">Pelajari Lebih Lanjut</button>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>CSS Styling</h3>
+                        <p>Styling elemen semantik dengan CSS modern</p>
+                        <ul>
+                            <li>Flexbox & Grid</li>
+                            <li>Responsive design</li>
+                            <li>CSS animations</li>
+                        </ul>
+                        <button class="btn btn-outline">Pelajari Lebih Lanjut</button>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-icon">⚡</div>
+                        <h3>JavaScript Integration</h3>
+                        <p>Menambahkan interaktivitas ke elemen semantik</p>
+                        <ul>
+                            <li>DOM manipulation</li>
+                            <li>Event handling</li>
+                            <li>API integration</li>
+                        </ul>
+                        <button class="btn btn-outline">Pelajari Lebih Lanjut</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio section -->
+        <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="portfolio-title">Proyek Siswa</h2>
+                    <p>Contoh implementasi semantic HTML dalam proyek nyata</p>
+                </header>
+                
+                <div class="portfolio-grid">
+                    <article class="portfolio-item">
+                        <div class="portfolio-image">
+                            <div class="project-mockup">Website Portfolio</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Portfolio Website</h3>
+                            <p>Website portfolio dengan struktur semantic HTML yang baik</p>
+                            <div class="portfolio-meta">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <time datetime="2024-01-15">15 Januari 2024</time>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-item">
+                        <div class="portfolio-image">
+                            <div class="project-mockup">Blog Website</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Blog Platform</h3>
+                            <p>Platform blog dengan struktur artikel yang semantik</p>
+                            <div class="portfolio-meta">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">PHP</span>
+                            </div>
+                            <time datetime="2024-01-10">10 Januari 2024</time>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-item">
+                        <div class="portfolio-image">
+                            <div class="project-mockup">E-commerce</div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Online Store</h3>
+                            <p>Toko online dengan struktur produk yang terorganisir</p>
+                            <div class="portfolio-meta">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <time datetime="2024-01-05">5 Januari 2024</time>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog section -->
+        <section class="blog" id="blog" aria-labelledby="blog-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="blog-title">Artikel Terbaru</h2>
+                    <p>Tips dan tutorial tentang semantic HTML</p>
+                </header>
+                
+                <div class="blog-grid">
+                    <article class="blog-post">
+                        <header class="post-header">
+                            <h3><a href="#" rel="bookmark">Panduan Lengkap Semantic HTML5</a></h3>
+                            <div class="post-meta">
+                                <time datetime="2024-01-20">20 Januari 2024</time>
+                                <span class="author">Oleh: Ahmad Rizki</span>
+                            </div>
+                        </header>
+                        <div class="post-content">
+                            <p>Pelajari semua elemen semantic HTML5 dan cara menggunakannya dengan benar dalam proyek website modern.</p>
+                        </div>
+                        <footer class="post-footer">
+                            <a href="#" class="read-more">Baca Selengkapnya</a>
+                        </footer>
+                    </article>
+                    
+                    <article class="blog-post">
+                        <header class="post-header">
+                            <h3><a href="#" rel="bookmark">Accessibility dengan Semantic HTML</a></h3>
+                            <div class="post-meta">
+                                <time datetime="2024-01-18">18 Januari 2024</time>
+                                <span class="author">Oleh: Siti Nurhaliza</span>
+                            </div>
+                        </header>
+                        <div class="post-content">
+                            <p>Bagaimana semantic HTML membantu membuat website yang lebih accessible untuk semua pengguna.</p>
+                        </div>
+                        <footer class="post-footer">
+                            <a href="#" class="read-more">Baca Selengkapnya</a>
+                        </footer>
+                    </article>
+                    
+                    <article class="blog-post">
+                        <header class="post-header">
+                            <h3><a href="#" rel="bookmark">SEO Optimization dengan HTML Semantik</a></h3>
+                            <div class="post-meta">
+                                <time datetime="2024-01-15">15 Januari 2024</time>
+                                <span class="author">Oleh: Budi Santoso</span>
+                            </div>
+                        </header>
+                        <div class="post-content">
+                            <p>Teknik menggunakan semantic HTML untuk meningkatkan SEO dan peringkat website di mesin pencari.</p>
+                        </div>
+                        <footer class="post-footer">
+                            <a href="#" class="read-more">Baca Selengkapnya</a>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="contact-title">Hubungi Kami</h2>
+                    <p>Mari bergabung dan belajar semantic HTML bersama</p>
+                </header>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <address class="contact-details">
+                            <div class="contact-item">
+                                <h4>Alamat</h4>
+                                <p>Jl. Pendidikan No. 123<br>
+                                Jakarta Selatan, 12345<br>
+                                Indonesia</p>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <h4>Telepon</h4>
+                                <p><a href="tel:+622112345678">+62 21 1234 5678</a></p>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@smkrpl.ac.id">info@smkrpl.ac.id</a></p>
+                            </div>
+                        </address>
+                    </div>
+                    
+                    <form class="contact-form" action="#" method="post" novalidate>
+                        <fieldset>
+                            <legend>Kirim Pesan</legend>
+                            
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap:</label>
+                                <input type="text" id="name" name="name" required aria-describedby="name-help">
+                                <small id="name-help">Masukkan nama lengkap Anda</small>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" required aria-describedby="email-help">
+                                <small id="email-help">Masukkan alamat email yang valid</small>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subjek:</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Pesan:</label>
+                                <textarea id="message" name="message" rows="5" required aria-describedby="message-help"></textarea>
+                                <small id="message-help">Tuliskan pesan Anda di sini</small>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SMK RPL</h3>
+                    <p>Membentuk generasi developer handal untuk masa depan Indonesia</p>
+                </div>
+                
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                        <a href="#" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SMK RPL. All rights reserved.</p>
+                <p>Dibuat dengan semantic HTML untuk accessibility yang lebih baik</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design - Media Queries</title>
+    <link rel="stylesheet" href="responsive_design.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header dengan Navigation -->
+        <header class="header">
+            <div class="logo">
+                <h1>SMK RPL</h1>
+                <span>Responsive Design</span>
+            </div>
+            <nav class="nav">
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>Belajar Responsive Design</h2>
+                <p>Website yang terlihat sempurna di semua perangkat</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Mulai Belajar</button>
+                    <button class="btn btn-secondary">Lihat Demo</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="device-mockup">
+                    <div class="device desktop">🖥️</div>
+                    <div class="device tablet">📱</div>
+                    <div class="device mobile">📱</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="about">
+            <div class="section-header">
+                <h2>Fitur Responsive Design</h2>
+                <p>Pelajari teknik modern untuk membuat website yang responsif</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile First</h3>
+                    <p>Desain dimulai dari perangkat mobile, kemudian ditingkatkan untuk desktop</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📐</div>
+                    <h3>Flexible Grid</h3>
+                    <p>Layout yang fleksibel menggunakan CSS Grid dan Flexbox</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🖼️</div>
+                    <h3>Responsive Images</h3>
+                    <p>Gambar yang menyesuaikan ukuran sesuai perangkat</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Loading</h3>
+                    <p>Optimasi performa untuk pengalaman pengguna yang lebih baik</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="section-header">
+                <h2>Layanan Pembelajaran</h2>
+                <p>Materi yang disesuaikan untuk siswa SMK RPL</p>
+            </div>
+            
+            <div class="services-container">
+                <div class="service-item">
+                    <div class="service-content">
+                        <h3>HTML Dasar</h3>
+                        <p>Pelajari struktur HTML, semantic elements, dan best practices</p>
+                        <ul>
+                            <li>Tag HTML5</li>
+                            <li>Form Elements</li>
+                            <li>Semantic Markup</li>
+                            <li>Accessibility</li>
+                        </ul>
+                    </div>
+                    <div class="service-image">
+                        <div class="code-preview">
+                            <div class="code-line"><span class="tag">&lt;header&gt;</span></div>
+                            <div class="code-line"><span class="tag">&lt;nav&gt;</span></div>
+                            <div class="code-line"><span class="tag">&lt;main&gt;</span></div>
+                            <div class="code-line"><span class="tag">&lt;footer&gt;</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-item reverse">
+                    <div class="service-content">
+                        <h3>CSS Modern</h3>
+                        <p>Styling dengan CSS3, Flexbox, Grid, dan Animations</p>
+                        <ul>
+                            <li>CSS Grid Layout</li>
+                            <li>Flexbox</li>
+                            <li>CSS Animations</li>
+                            <li>Custom Properties</li>
+                        </ul>
+                    </div>
+                    <div class="service-image">
+                        <div class="css-preview">
+                            <div class="css-rule">.container {</div>
+                            <div class="css-property">  display: grid;</div>
+                            <div class="css-property">  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));</div>
+                            <div class="css-rule">}</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-content">
+                        <h3>Responsive Design</h3>
+                        <p>Media queries dan teknik responsive untuk semua perangkat</p>
+                        <ul>
+                            <li>Media Queries</li>
+                            <li>Breakpoints</li>
+                            <li>Mobile First</li>
+                            <li>Testing Tools</li>
+                        </ul>
+                    </div>
+                    <div class="service-image">
+                        <div class="media-query-preview">
+                            <div class="mq-line">@media (max-width: 768px) {</div>
+                            <div class="mq-property">  .container {</div>
+                            <div class="mq-property">    padding: 10px;</div>
+                            <div class="mq-property">  }</div>
+                            <div class="mq-line">}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio" id="portfolio">
+            <div class="section-header">
+                <h2>Proyek Siswa</h2>
+                <p>Contoh hasil karya siswa SMK RPL</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="project-mockup">Website Portfolio</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Portfolio Website</h3>
+                        <p>Website portfolio responsif dengan animasi CSS</p>
+                        <div class="tech-stack">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                            <span class="tech">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="project-mockup">E-commerce</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Online Store</h3>
+                        <p>Website toko online dengan design modern</p>
+                        <div class="tech-stack">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                            <span class="tech">PHP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="project-mockup">Dashboard</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Admin Dashboard</h3>
+                        <p>Dashboard admin dengan layout responsif</p>
+                        <div class="tech-stack">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                            <span class="tech">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Mari bergabung dan belajar bersama</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@smkrpl.ac.id</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h4>Telepon</h4>
+                            <p>+62 21 1234 5678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Alamat</h4>
+                            <p>Jl. Pendidikan No. 123<br>Jakarta Selatan</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SMK RPL</h3>
+                    <p>Membentuk generasi developer handal untuk masa depan Indonesia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SMK RPL. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Mobile Navigation Toggle
+        document.getElementById('navToggle').addEventListener('click', function() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

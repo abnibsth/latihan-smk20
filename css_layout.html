@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout - Flexbox dan Grid</title>
+    <link rel="stylesheet" href="css_layout.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Belajar CSS Layout - Flexbox & Grid</h1>
+            <p>Contoh implementasi layout modern untuk siswa SMK RPL</p>
+        </header>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="#flexbox">Flexbox</a></li>
+                <li><a href="#grid">Grid</a></li>
+                <li><a href="#responsive">Responsive</a></li>
+                <li><a href="#practical">Praktis</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <section id="flexbox" class="section">
+                <h2>1. Flexbox Layout</h2>
+                <p>Flexbox adalah cara modern untuk mengatur layout dalam satu dimensi (baris atau kolom).</p>
+                
+                <div class="flexbox-demo">
+                    <h3>Flexbox Container (justify-content: space-between)</h3>
+                    <div class="flex-container space-between">
+                        <div class="flex-item">Item 1</div>
+                        <div class="flex-item">Item 2</div>
+                        <div class="flex-item">Item 3</div>
+                    </div>
+
+                    <h3>Flexbox Container (justify-content: center)</h3>
+                    <div class="flex-container center">
+                        <div class="flex-item">Item 1</div>
+                        <div class="flex-item">Item 2</div>
+                        <div class="flex-item">Item 3</div>
+                    </div>
+
+                    <h3>Flexbox dengan Flex-wrap</h3>
+                    <div class="flex-container wrap">
+                        <div class="flex-item">Item 1</div>
+                        <div class="flex-item">Item 2</div>
+                        <div class="flex-item">Item 3</div>
+                        <div class="flex-item">Item 4</div>
+                        <div class="flex-item">Item 5</div>
+                        <div class="flex-item">Item 6</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="grid" class="section">
+                <h2>2. CSS Grid Layout</h2>
+                <p>Grid adalah sistem layout dua dimensi yang memungkinkan pengaturan baris dan kolom secara bersamaan.</p>
+                
+                <div class="grid-demo">
+                    <h3>Grid 3x3</h3>
+                    <div class="grid-container">
+                        <div class="grid-item">1</div>
+                        <div class="grid-item">2</div>
+                        <div class="grid-item">3</div>
+                        <div class="grid-item">4</div>
+                        <div class="grid-item">5</div>
+                        <div class="grid-item">6</div>
+                        <div class="grid-item">7</div>
+                        <div class="grid-item">8</div>
+                        <div class="grid-item">9</div>
+                    </div>
+
+                    <h3>Grid dengan Area Names</h3>
+                    <div class="grid-layout">
+                        <div class="header-area">Header</div>
+                        <div class="sidebar-area">Sidebar</div>
+                        <div class="main-area">Main Content</div>
+                        <div class="footer-area">Footer</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="responsive" class="section">
+                <h2>3. Responsive Layout</h2>
+                <p>Kombinasi flexbox dan grid untuk layout yang responsif.</p>
+                
+                <div class="responsive-demo">
+                    <div class="card-container">
+                        <div class="card">
+                            <h4>Card 1</h4>
+                            <p>Ini adalah contoh card dengan flexbox layout.</p>
+                        </div>
+                        <div class="card">
+                            <h4>Card 2</h4>
+                            <p>Card ini akan menyesuaikan ukuran layar.</p>
+                        </div>
+                        <div class="card">
+                            <h4>Card 3</h4>
+                            <p>Layout responsif menggunakan CSS Grid.</p>
+                        </div>
+                        <div class="card">
+                            <h4>Card 4</h4>
+                            <p>Perfect untuk website modern.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="practical" class="section">
+                <h2>4. Contoh Praktis - Dashboard</h2>
+                <p>Implementasi layout dalam dashboard sederhana.</p>
+                
+                <div class="dashboard">
+                    <div class="dashboard-header">
+                        <h3>Dashboard Siswa RPL</h3>
+                        <div class="user-info">
+                            <span>Selamat datang, Ahmad!</span>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-content">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h4>Nilai Rata-rata</h4>
+                                <div class="stat-value">85</div>
+                            </div>
+                            <div class="stat-card">
+                                <h4>Proyek Selesai</h4>
+                                <div class="stat-value">12</div>
+                            </div>
+                            <div class="stat-card">
+                                <h4>Kehadiran</h4>
+                                <div class="stat-value">95%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="content-grid">
+                            <div class="content-card">
+                                <h4>Mata Pelajaran</h4>
+                                <ul>
+                                    <li>HTML/CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>PHP</li>
+                                    <li>Database</li>
+                                </ul>
+                            </div>
+                            <div class="content-card">
+                                <h4>Proyek Terbaru</h4>
+                                <ul>
+                                    <li>Website Portfolio</li>
+                                    <li>Aplikasi CRUD</li>
+                                    <li>Dashboard Admin</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Belajar CSS Layout - SMK RPL</p>
+        </footer>
+    </div>
+</body>
+</html>

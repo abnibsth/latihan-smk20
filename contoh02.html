@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh 02 (Modern)</title>
+  <style>
+    body {
+     background:#00CCFF; color:#FF0000;
+    font-family:system-ui, Arial, sans-serif; }
+    .hitam { color:#000; }
+    .banner {
+      width:50%;
+      background:#000099; color:#fff; padding:.5rem 1rem; font-size:2rem;
+      white-space:nowrap; overflow:hidden; position:relative;
+    }
+    .banner span {
+      position:relative; 
+      display:inline-block;
+      animation: jalan 10s linear infinite;
+    }
+    @keyframes jalan {
+      from { transform: translateX(100%); }
+      to   { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body>
+
+  <p>Ini adalah contoh penggunaan formatting TAG dalam HTML <br>
+     masing-masing TAG memiliki atribut masing-masing
+  </p>
+
+  <p class="hitam">Ini juga termasuk contoh penggunaan formatting TAG</p>
+
+  <div class="banner"><span>Ini juga salah satu penggunaan Tag</span></div>
+
+</body>
+</html>

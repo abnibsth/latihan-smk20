@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form HTML Dasar - Belajar Input Data</title>
+    <link rel="stylesheet" href="form_basic.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Form Pendaftaran Siswa SMK RPL</h1>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Data Pribadi</legend>
+
+          <div class="form-group">
+            <label for="nama">Nama Lengkap:</label>
+            <input type="text" id="nama" name="nama" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="telepon">No. Telepon:</label>
+            <input
+              type="tel"
+              id="telepon"
+              name="telepon"
+              pattern="[0-9]{10,12}"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="tanggal_lahir">Tanggal Lahir:</label>
+            <input type="date" id="tanggal_lahir" name="tanggal_lahir" />
+          </div>
+
+          <div class="form-group">
+            <label for="jenis_kelamin">Jenis Kelamin:</label>
+            <select id="jenis_kelamin" name="jenis_kelamin">
+              <option value="">Pilih Jenis Kelamin</option>
+              <option value="laki-laki">Laki-laki</option>
+              <option value="perempuan">Perempuan</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Data Akademik</legend>
+
+          <div class="form-group">
+            <label for="jurusan">Jurusan:</label>
+            <select id="jurusan" name="jurusan">
+              <option value="">Pilih Jurusan</option>
+              <option value="rpl">Rekayasa Perangkat Lunak</option>
+              <option value="tkj">Teknik Komputer dan Jaringan</option>
+              <option value="mm">Multimedia</option>
+              <option value="otkp">
+                Otomatisasi dan Tata Kelola Perkantoran
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Mata Pelajaran Favorit:</label>
+            <div class="checkbox-group">
+              <label
+                ><input type="checkbox" name="mapel[]" value="html" />
+                HTML/CSS</label
+              >
+              <label
+                ><input type="checkbox" name="mapel[]" value="javascript" />
+                JavaScript</label
+              >
+              <label
+                ><input type="checkbox" name="mapel[]" value="php" /> PHP</label
+              >
+              <label
+                ><input type="checkbox" name="mapel[]" value="database" />
+                Database</label
+              >
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Level Pengalaman:</label>
+            <div class="radio-group">
+              <label
+                ><input type="radio" name="level" value="pemula" />
+                Pemula</label
+              >
+              <label
+                ><input type="radio" name="level" value="menengah" />
+                Menengah</label
+              >
+              <label
+                ><input type="radio" name="level" value="lanjutan" />
+                Lanjutan</label
+              >
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pesan dan Komentar</legend>
+
+          <div class="form-group">
+            <label for="pesan">Pesan/Komentar:</label>
+            <textarea
+              id="pesan"
+              name="pesan"
+              rows="4"
+              placeholder="Tuliskan pesan atau komentar Anda..."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>
+              <input type="checkbox" name="setuju" required />
+              Saya setuju dengan syarat dan ketentuan
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Kirim Data</button>
+          <button type="reset" class="btn btn-secondary">Reset Form</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
